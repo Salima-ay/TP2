@@ -2,6 +2,7 @@
 #include "Hotel.h"
 #include "Room.h"
 #include <vector>
+#include <iostream>
 
 Hotel::Hotel(const std::string& id_unique, const std::string& name_hotel, const std::string& city)
 : id_unique_(id_unique), name_hotel_(name_hotel), city_(city) {}
@@ -23,8 +24,8 @@ void Hotel::displayRooms() const {
     }
 }
 
-void Hotel::addRoom(int room_number) { // on ajoute des chmabres au tableau 
-    rooms.push_back(Room);
+void Hotel::addRoom(const Room& room) { // on ajoute des chmabres au tableau 
+    rooms_.push_back(room);
 } 
 
 bool Hotel::removeRoom(int room_number) {
