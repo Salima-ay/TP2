@@ -37,3 +37,9 @@ bool Hotel::removeRoom(int room_number) {
     }
     return false;
 }
+
+void Hotel::availableRooms() const {
+    for (const Room& room : rooms_) { // pour chaque room  de type const Room& dans le vecteur room_ on va fficher les chambres disponibles 
+        std::cout << "Chambre disponible " << room.room_number() << " - " << room.room_type() << " - " << room.room_price() << std::endl;
+    }
+}

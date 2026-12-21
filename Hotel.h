@@ -17,6 +17,7 @@ class Hotel {
     void displayRooms() const; // getter pour afficher le vecteur de chambres
     void addRoom(const Room& room); //methode pour ajouter des chambress
     bool removeRoom(int room_number);// methode pour supprimer une chambre
+    void availableRooms() const; // pour afficher les chambres disponibles 
 
 
     private:
