@@ -16,6 +16,9 @@ int main () {
     std::cout << "le client s'appelle: " << client1.get_full_name() << " et son identifiant unique est : " << client1.user_id() << std::endl;
     std::cout << " L'hotel s'appelle: " << Plaza.name_hotel() << " et il est situe dan la ville de : " << Plaza.city() << std::endl;
     std::cout << " on a la chambre : " << Royal.room_number() << " qui est disponible au prix de : " << Royal.room_price() << std::endl;
+    std::cout << " Tableau de la liste des chambres " << std::endl;
+    Plaza.addRoom(Royal); //on ajoute la chambre au tableau
+    Plaza.displayRooms(); // on appelle diretcement l affichage ici sans cout car c est un void 
 
    
     return 0;
