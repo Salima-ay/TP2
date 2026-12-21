@@ -1,10 +1,23 @@
 #ifndef ROOM_H
 #define ROOM_H
 #include <string>
-#include <vector>
 
-class Room { 
-    
 
+class Room {
+
+public:
+    Room(int room_number, const std::string& room_type, double room_price);
+
+    int room_number() const;
+    const std::string& room_type() const;
+    double room_price() const;
+
+    void setPrice(double new_price);
+
+private:
+    int room_number_;
+    std::string room_type_;
+    double room_price_;
 };
+
 #endif
