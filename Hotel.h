@@ -14,9 +14,9 @@ class Hotel {
     const std::string& name_hotel() const;
     const std::string& city() const;
 
-    std::vector<Room> rooms() const;  // getter pour le vecteur de chambres
-    std::vector<Room> add_room(const std::string& room_number); //methode pour ajouter des chambress
-    std::vector<Room> remove_room(const std::string& room_number);// methode pour supprimer une chambre
+    void displayRooms() const; // getter pour afficher le vecteur de chambres
+    void addRoom(const Room& room); //methode pour ajouter des chambress
+    bool removeRoom(int room_number);// methode pour supprimer une chambre
 
 
     private:
@@ -24,7 +24,7 @@ class Hotel {
     std::string name_hotel_;
     std::string city_;
     
-std::vector<Room> rooms_; // creer un vecteur pour contenir les chambres 
+    std::vector<Room> rooms_; // creer un vecteur pour contenir les chambres 
 
 };
 
