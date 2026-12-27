@@ -13,7 +13,7 @@ public:
     double room_price() const;
     bool isAvailable() const; 
 
-    void setPrice(double new_price); //setters
+    void setPrice(double new_price); //setter pour changer le prix
    
 
 private:
